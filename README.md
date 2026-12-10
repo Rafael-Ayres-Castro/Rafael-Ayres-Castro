@@ -36,24 +36,14 @@ Hoje meu foco é **desenvolvimento full stack, orquestração de agentes de IA e
 
 ---
 
-### 📘 Projetos em destaque
-
-<p align="left">
-  <a href="https://github.com/Rafael-Ayres-Castro/bcb-indicadores-pipeline">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rafael-Ayres-Castro&repo=bcb-indicadores-pipeline&theme=tokyonight&hide_border=true" alt="bcb-indicadores-pipeline" />
-  </a>
-  <!-- Para adicionar outro projeto, copie o bloco acima e troque o nome do repositório nos DOIS lugares (link e repo=):
-  <a href="https://github.com/Rafael-Ayres-Castro/NOME-DO-REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rafael-Ayres-Castro&repo=NOME-DO-REPO&theme=tokyonight&hide_border=true" alt="NOME-DO-REPO" />
-  </a>
-  -->
-</p>
+### 📘 Projetos 
 
 <a href="https://github.com/Rafael-Ayres-Castro?tab=repositories">
   <img alt="Todos os repositórios" src="https://custom-icon-badges.demolab.com/badge/-Ver%20todos%20os%20reposit%C3%B3rios-1a1b27?style=for-the-badge&logo=repo&logoColor=white" />
 </a>
 
 ---
+
 
 ### 🛠️ Linguagens e Tecnologias
 
